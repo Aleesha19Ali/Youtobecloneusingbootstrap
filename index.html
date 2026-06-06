@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youtube Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body>
+  <!-- nav bar -->
+  <header class="sticky-top">
+    <nav class="navbar container-fluid px-2 px-md-4">
+      <!-- left side -->
+      <div class="first-child d-flex align-items-center gap-4">
+        <i class="fa-solid fa-bars menu-icons"></i>
+        <!-- youtube logo -->
+        <img src="./image/logoimage.png" alt="YouTube Logo" width="120" />
+      </div>
+      <!-- search bar -->
+      <div class="second-child d-md-flex d-none align-items-center">
+        <div class="seacrh-bar d-flex align-items-center">
+          <input type="search" placeholder="Search" class="nav-input" />
+          <button>
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+        <div class="mic-icon">
+          <i class="fa-solid fa-microphone"></i>
+        </div>
+      </div>
+      <div class="third-child d-flex gap-3 align-items-center">
+        <div class="create-btn">
+          <span>+</span>
+          <span>Create</span>
+        </div>
+        <i class="fa-regular fa-bell"></i>
+        <!-- profile-image -->
+        <img src="https://www.perfocal.com/blog/content/images/2021/01/Perfocal_17-11-2019_TYWFAQ_100_standard-3.jpg"
+          alt="Profile-image" width="50" height="50" class="profile-img" />
+      </div>
+    </nav>
+  </header>
+
+  <!-- main content -->
+  <main>
+    <section class="main-content container-fluid mt-3 d-flex">
+      <!-- left side bar -->
+
+      <div class="left-sidebar d-none d-md-flex flex-column 
+         gap-3 ">
+        <div class="first-child d-flex flex-column border-bottom gap-3 ">
+          <div class="sidebar-items d-flex flex-column flex-md-row gap-2 align-items-center gap-md-4 fs-5 ps-3">
+            <i class="fa-solid fa-house"></i>
+            <p class="mb-0">Home</p>
+          </div>
+          <div class="sidebar-items d-flex flex-column flex-md-row gap-2 align-items-center gap-md-4 fs-5 ps-3 mb-4">
+            <i class="fa-brands fa-vine"></i>
+            <p class="mb-0">Shorts</p>
+          </div>
+        </div>
+
+        <!-- 3rd child of left side bar -->
+        <div class="second-child m-0 ">
+          <h2 class="fs-5 sidebar-items">Subscriptions</h2>
+          <div class="second-childe-items sidebar-items ">
+            <img
+              src="https://yt3.googleusercontent.com/PLAEfi0GB8ML4jmwh5BxTaOt8_a8BqjOiy7DwJSGQiRYh6MIdvZKZi3jHzkGv4k4Qo53uoJo_ZQ=s160-c-k-c0x00ffffff-no-rj"
+              alt="" />
+            <a href="https://www.youtube.com/@syedmuzammilofficial7067" target="_blank">Syed Muzammil offical</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <img
+              src="https://yt3.googleusercontent.com/ytc/AIdro_lytZcfh-EuwVi1ZOpdyAzFC3QSTTFoRJpF-JuaKD4F6QY=s160-c-k-c0x00ffffff-no-rj"
+              alt="" />
+            <a href="https://www.youtube.com/@Thewideside" target="_blank">The Wide Side</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <img
+              src="https://yt3.googleusercontent.com/AwReGBQCIpa_7Pp4Na6OjJ4E1PEU0U31U6ns5_XOr1YtC8VO4-4AyEnKZFQKO2Yq0frLp11G=s160-c-k-c0x00ffffff-no-rj"
+              alt="" />
+            <a href="https://www.youtube.com/@JunaidAkramClips" target="_blank">Junaid Akram Clips</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <img
+              src="https://yt3.googleusercontent.com/CaGPz_8FC3TW-Mq6brppTvJOQULBMUJwNvXNzg6kt3q9J1seOQkfgnjjeTxpjy_y6RlfMqDe3N8=s160-c-k-c0x00ffffff-no-rj"
+              alt="" />
+            <a href="https://www.youtube.com/@AunAliKhosa" target="_blank">Aun Ali Khosa</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <img
+              src="https://yt3.googleusercontent.com/Q7yBuhbnIa1aEl4a6oog6nGuAhNu4zOijfMSdtiGZGcTZP5xZCYSShPAf7FgLMsiwhC3zxsOFA=s160-c-k-c0x00ffffff-no-rj"
+              alt="" />
+            <a href="https://www.youtube.com/@ProfRJosephPonniah" target="_blank">Prof. Joseph Ponniah</a>
+          </div>
+          <div class="second-childe-items sidebar-items mb-3">
+            <img
+              src="https://yt3.googleusercontent.com/ZWUE2qH_xllEkxetGmr4zbfaoi0rlhICfA_B8ZhWsHmnGrhLK4voOumGQuz2RGh2ohc5wi8D9Q=s160-c-k-c0x00ffffff-no-rj"
+              alt="" />
+            <a href="https://www.youtube.com/@casj" target="_blank">Fast Education</a>
+          </div>
+        </div>
+
+        <!-- 4th child of left side bar -->
+        <div class="second-child m-0">
+          <h2 class="fs-5 sidebar-items">You</h2>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-regular fa-user"></i>
+            <a href="https://www.youtube.com/" target="_blank">Your channel</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-regular fa-clock"></i>
+            <a href="https://www.youtube.com/" target="_blank">History</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-solid fa-list-check"></i>
+            <a href="https://www.youtube.com/" target="_blank">Playlists</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-regular fa-thumbs-up"></i>
+            <a href="https://www.youtube.com/" target="_blank">Liked videos</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-solid fa-video"></i>
+            <a href="https://www.youtube.com/" target="_blank">Your videos</a>
+          </div>
+          <div class="second-childe-items sidebar-items mb-3">
+            <i class="fa-solid fa-arrow-down"></i>
+            <a href="https://www.youtube.com/" target="_blank">Downloads</a>
+          </div>
+        </div>
+
+        <!-- 5th child of left side bar -->
+        <div class="second-child m-0">
+          <h2 class="fs-5 sidebar-items">More from YouTube</h2>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-brands fa-youtube"></i>
+            <a href="https://www.youtube.com/premium" target="_blank">YouTube Premium</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-regular fa-circle-play"></i>
+            <a href="https://music.youtube.com/" target="_blank">YouTube Music</a>
+          </div>
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-brands fa-youtube"></i>
+            <a href="https://www.youtubekids.com/?source=youtube_web" target="_blank">YouTube Kids>
+          </div>
+
+        </div>
+
+        <!-- 6th child of left side bar -->
+        <div class="second-child m-0">
+
+          <div class="second-childe-items sidebar-items">
+            <i class="fa-regular fa-flag"></i>
+            <a href="https://www.youtube.com/reporthistory" target="_blank">Report history</a>
+
+
+          </div>
+
+
+
+
+
+
+        </div>
+
+        <!-- 7th child of left side bar -->
+        <div class="second-child m-0">
+
+          <div class="second-childe-items ">
+
+            <p class="terms-condition">About Press Copyright Contact us Creators Advertise Developers</p>
+
+            <p class="terms-condition">Terms Privacy Policy & SafetyHow YouTube works Test new features</p>
+            <p style="color: #d3d3d3;">© 2026 Google LLC</p>
+
+          </div>
+
+        </div>
+
+
+
+
+
+
+      </div>
+
+
+
+<!-- right sided -->
+      <div class="right-sided  col-10">
+        <!-- category bar -->
+        <div class="category-bar d-flex gap-3  overflow-auto">
+          <button class="btn rounded-3 bg-dark text-light">All</button>
+          <button class="btn  rounded-3">Music</button>
+          <button class="btn  rounded-3">Gaming</button>
+          <button class="btn  rounded-3">News</button>
+          <button class="btn  rounded-3">CSS</button>
+          <button class="btn  rounded-3">HTML</button>
+          <button class="btn  rounded-3">Bootstrap</button>
+          <button class="btn  rounded-3">React</button>
+          <button class="btn  rounded-3">JavaScript</button>
+          <button class="btn  rounded-3">Skills</button>
+          <button class="btn  rounded-3">Self-confidence</button>
+          <button class="btn  rounded-3">English Garmmar</button>
+          <button class="btn  rounded-3">AI</button>
+          <button class="btn  rounded-3">Live</button>
+          <button class="btn  rounded-3">Ideas</button>
+          <button class="btn  rounded-3">Mixes</button>
+          <button class="btn  rounded-3">Editing</button>
+          <button class="btn  rounded-3">Dua</button>
+          <button class="btn  rounded-3">Mobile Phones</button>
+          <button class="btn  rounded-3">Infromation</button>
+          <button class="btn  rounded-3">New to You</button>
+          <button class="btn  rounded-3">News</button>
+          <button class="btn  rounded-3">Watched</button>
+          <button class="btn  rounded-3">Recently uploaded</button>
+        </div>
+
+        <!-- videos container -->
+        <div class="video-container">
+          <div class="row g-4 ms-2">
+           <!-- 1st card -->
+            <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/hq720 (4).avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/channels4_profile (2).jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      Class 02 - VS Code Complete Guide + HTML Introduction
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                      Skill Campus
+                    </p>
+
+                    <p class="small text-secondary">
+                      112 views • Streamed 14 hours ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- 2nd card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/hq720 (2).avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/sharianlogo.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     Stop Coding Like a Followers! 5 Mistakes Keeping You Stuck After Tutorials
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                    Sheryians Coding School
+                    </p>
+
+                    <p class="small text-secondary">
+                      51k views • 2 months ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <!-- 3rd card -->
+               <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/hq720 (1).avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      40 Things To Do When Your'e Bored At Home 
+                      
+
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                     Blissy Corner
+                    </p>
+
+                    <p class="small text-secondary">
+                      56k views • 12 days ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+             <!-- 4th card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail1.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo2.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     A Day in the Life of a Software Engineer in Pakistan
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                      CreateByte
+                    </p>
+
+                    <p class="small text-secondary">
+                      1.2k views • 11 months ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            
+ <!-- 5th card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail2.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo3.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     
+This is a sign of Allah to watch this video
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                     Toward Creator
+                    </p>
+
+                    <p class="small text-secondary">
+                     92k views • 2 months ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+             <!-- 6th card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail3.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo4.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      How to Train Your Brain to Think in English Stop Translating | Muniba Mazari Motivation
+
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                      Mellow English Podcast
+                    </p>
+
+                    <p class="small text-secondary">
+                     32k views • 2 days ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- shorts videos -->
+         <div class="video-container">
+          <div class="shorts-row g-4 ms-2">
+           <!-- 1st card -->
+            <div >
+
+              <div>
+
+                <img src="./image/oardefault.avif" alt="" class="short-thumbnail img-fluid rounded-3">
+
+                <div class="mt-2">
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      Coding With AI Be Like
+                    </h6>
+                    <p class="small text-secondary">
+                      390k views 
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- 2nd card -->
+               <div>
+
+              <div >
+
+                <img src="./image/oardefault (1).avif" alt="" class="short-thumbnail img-fluid rounded-3">
+
+                <div class="  mt-2">
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     Quran Recited at Harvard University
+                    </h6>
+                    <p class="small text-secondary">
+                      390k views 
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+           
+
+
+
+            <!-- 3rd card -->
+              <div>
+
+              <div>
+
+                <img src="./image/oardefault (2).avif" alt="" class="short-thumbnail img-fluid rounded-3">
+
+                <div class=" mt-2">
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     Must share your projects in resume
+                    </h6>
+                    <p class="small text-secondary">
+                      8.8M views 
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+             <!-- 4th card -->
+              <div >
+
+              <div>
+
+                <img src="./image/oardefault (3).avif" alt="" class=" short-thumbnail  img-fluid rounded-3">
+
+                <div class=" mt-2">
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     Which database Will You Choose?
+                    </h6>
+                    <p class="small text-secondary">
+                      860k views 
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            
+ <!-- 5th card -->
+             <div >
+
+              <div>
+
+                <img src="./image/oar1.avif" alt="" class="short-thumbnail img-fluid rounded-3">
+
+                <div class=" mt-2">
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      Raju
+                    </h6>
+                    <p class="small text-secondary">
+                      390k views 
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+  
+
+          </div>
+
+        </div>
+
+
+
+
+
+         <!-- videos container -->
+        <div class="video-container">
+          <div class="row g-4 ms-2">
+           <!-- 1st card -->
+            <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail4.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo5.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      One Hour a Day Can Change Your Life
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                     Jim Rohn MOtivation HQ
+                    </p>
+
+                    <p class="small text-secondary">
+                      1.4M views • 1 year ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- 2nd card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thaumbnail6.jpg" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo7.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     Best 2D to 3D Converter
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                    AI 3D Films
+                    </p>
+
+                    <p class="small text-secondary">
+                      51k views • 2 months ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <!-- 3rd card -->
+               <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail5.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo6.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      The step-by-step islamic process to build discipline in your life 
+                      
+
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                    Sh. Abdullah Oduro
+                    </p>
+
+                    <p class="small text-secondary">
+                      56k views • 1 months ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+             <!-- 4th card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail7.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo8.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     I Replaced My Phone With a NoteBook
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                      Sarthak Virani
+                    </p>
+
+                    <p class="small text-secondary">
+                      172k views • 12 days ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            
+ <!-- 5th card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail9.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo9.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                      4 RESUME PROJECTS THAT WILL ACTUALLY GET YOU HIRED IN 2026
+                     
+
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                     Iman Musa
+                    </p>
+
+                    <p class="small text-secondary">
+                     848 views • 1 day ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+             <!-- 6th card -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+
+              <div class="video-card">
+
+                <img src="./image/thumbnail8.avif" alt="" class="video-thumbnail img-fluid rounded-3">
+
+                <div class="video-info d-flex gap-3 mt-3">
+
+                  <img src="./image/logo10.jpg" width="40" height="40" class="rounded-circle">
+
+                  <div>
+
+                    <h6 class="fw-bold mb-1">
+                     How to Convert Claude Website Deisgn into Elementor?
+
+
+                    </h6>
+
+                    <p class="mb-0 text-secondary">
+                     Digital Coach Archana
+                    </p>
+
+                    <p class="small text-secondary">
+                     917 views • 2 days ago
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+
+
+      </div>
+    </section>
+
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
