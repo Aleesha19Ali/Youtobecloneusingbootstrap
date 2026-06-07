@@ -13,8 +13,8 @@
 
 <body>
   <!-- nav bar -->
-  <header class="sticky-top">
-    <nav class="navbar container-fluid px-2 px-md-4">
+  <header class=" bg-white">
+    <nav class="navbar container-fluid px-2 px-md-4 d-flex justify-content-between align-items-center">
       <!-- left side -->
       <div class="first-child d-flex align-items-center gap-4">
         <i class="fa-solid fa-bars menu-icons"></i>
@@ -34,7 +34,7 @@
         </div>
       </div>
       <div class="third-child d-flex gap-3 align-items-center">
-        <div class="create-btn">
+        <div class="create-btn d-none d-sm-flex">
           <span>+</span>
           <span>Create</span>
         </div>
@@ -44,21 +44,22 @@
           alt="Profile-image" width="50" height="50" class="profile-img" />
       </div>
     </nav>
+    
   </header>
 
   <!-- main content -->
   <main>
-    <section class="main-content container-fluid mt-3 d-flex">
+    <section class="main-content container-fluid  d-flex mt-4">
       <!-- left side bar -->
 
-      <div class="left-sidebar d-none d-md-flex flex-column 
+      <div class="left-sidebar d-none d-md-none d-lg-flex flex-column 
          gap-3 ">
-        <div class="first-child d-flex flex-column border-bottom gap-3 ">
-          <div class="sidebar-items d-flex flex-column flex-md-row gap-2 align-items-center gap-md-4 fs-5 ps-3">
+        <div class="first-child d-flex flex-column border-bottom gap-3 pt-3">
+          <div class="sidebar-items  fs-5 ps-3">
             <i class="fa-solid fa-house"></i>
             <p class="mb-0">Home</p>
           </div>
-          <div class="sidebar-items d-flex flex-column flex-md-row gap-2 align-items-center gap-md-4 fs-5 ps-3 mb-4">
+          <div class="sidebar-items fs-5 ps-3 mb-4">
             <i class="fa-brands fa-vine"></i>
             <p class="mb-0">Shorts</p>
           </div>
@@ -193,9 +194,9 @@
 
 
 <!-- right sided -->
-      <div class="right-sided  col-10">
+      <div class="right-sided flex-grow-1 overflow-hidden">
         <!-- category bar -->
-        <div class="category-bar d-flex gap-3  overflow-auto">
+        <div class="category-bar d-flex gap-3  px-2  ">
           <button class="btn rounded-3 bg-dark text-light">All</button>
           <button class="btn  rounded-3">Music</button>
           <button class="btn  rounded-3">Gaming</button>
@@ -442,7 +443,7 @@ This is a sign of Allah to watch this video
 
 
         <!-- shorts videos -->
-         <div class="video-container">
+         <div class="video-container pt-0">
           <div class="shorts-row g-4 ms-2">
            <!-- 1st card -->
             <div >
@@ -454,7 +455,7 @@ This is a sign of Allah to watch this video
                 <div class="mt-2">
                   <div>
 
-                    <h6 class="fw-bold mb-1">
+                    <h6 class="fw-bold mb-1 ">
                       Coding With AI Be Like
                     </h6>
                     <p class="small text-secondary">
@@ -479,7 +480,7 @@ This is a sign of Allah to watch this video
                 <div class="  mt-2">
                   <div>
 
-                    <h6 class="fw-bold mb-1">
+                    <h6 class="fw-bold mb-1 ">
                      Quran Recited at Harvard University
                     </h6>
                     <p class="small text-secondary">
